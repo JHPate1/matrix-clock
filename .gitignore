@@ -1,0 +1,16 @@
+# KiCad local/temp files
+*.backup-*
+*.lck
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+
+# Build artifacts
+.pio/
+build/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
